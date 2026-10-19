@@ -3,17 +3,17 @@ const About = () => {
     {
       title: "Full Stack Development",
       description:
-        "Building modern web applications across frontend, backend, APIs, and databases.",
+        "Building modern web applications with React, Next.js, TypeScript, APIs, and databases.",
     },
     {
-      title: "AI-Driven Development",
+      title: "Real-World Projects",
       description:
-        "Exploring AI-powered features to create smarter and more useful digital products.",
+        "Turning practical ideas and real-world problems into useful, responsive, and deployed web applications.",
     },
     {
-      title: "User-Focused Approach",
+      title: "User-Focused Development",
       description:
-        "Creating responsive, accessible, and practical experiences with clean and thoughtful design.",
+        "Creating clean, responsive, accessible, and intuitive experiences with thoughtful design and functionality.",
     },
   ];
 
@@ -38,14 +38,16 @@ const About = () => {
             </h2>
 
             <p className="mt-6 max-w-xl text-lg leading-8 text-gray-600">
-              I&apos;m Nadia Akter, an AI-Driven Full Stack Web Engineer focused
-              on building modern and user-friendly web applications.
+              I&apos;m Nadia Akter, a Full Stack Web Developer in training
+              focused on building modern, responsive, and user-friendly web
+              applications.
             </p>
 
             <p className="mt-5 max-w-xl leading-7 text-gray-500">
-              I enjoy turning ideas and real-world problems into clean,
-              responsive, and practical digital experiences using modern web
-              technologies.
+              I enjoy turning ideas and real-world problems into practical
+              digital experiences using React, Next.js, TypeScript, and modern
+              web technologies. I&apos;m continuously learning and improving
+              through hands-on projects.
             </p>
           </div>
 
@@ -83,7 +85,7 @@ const About = () => {
               </p>
 
               <p className="mt-2 text-lg font-semibold text-gray-950">
-                Full Stack Web Development + AI-Powered Solutions
+                Full Stack Web Development
               </p>
             </div>
 

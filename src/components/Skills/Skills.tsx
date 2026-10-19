@@ -2,7 +2,7 @@ const Skills = () => {
   const skills = [
     {
       category: "Frontend",
-      description: "Building modern and responsive user interfaces.",
+      description: "Building modern, responsive, and user-friendly interfaces.",
       technologies: [
         "html",
         "css",
@@ -15,18 +15,18 @@ const Skills = () => {
     },
     {
       category: "Backend",
-      description: "Creating APIs and server-side applications.",
+      description: "Building APIs and server-side functionality for web applications.",
       technologies: ["nodejs", "express"],
     },
     {
       category: "Database",
-      description: "Working with modern database technologies.",
+      description: "Working with databases to manage and organize application data.",
       technologies: ["mongodb"],
     },
     {
       category: "Tools & Deployment",
-      description: "Managing code, collaboration, and deployment.",
-      technologies: ["git", "github", "vercel"],
+      description: "Managing code, collaboration, and deploying web applications.",
+      technologies: ["git", "github", "vercel", "netlify"],
     },
   ];
 
@@ -43,8 +43,8 @@ const Skills = () => {
           </h2>
 
           <p className="mt-5 text-lg leading-8 text-gray-600">
-            Technologies and tools I use to build modern, scalable, and
-            user-focused digital experiences.
+            Technologies and tools I use to build modern, responsive, and
+            user-focused web applications.
           </p>
         </div>
 

@@ -1,4 +1,3 @@
-
 const Contact = () => {
   return (
     <section id="contact" className="bg-white py-24">
@@ -18,21 +17,28 @@ const Contact = () => {
               </h2>
 
               <p className="mt-6 max-w-xl text-base leading-8 text-gray-400">
-                Have an idea, project, or opportunity in mind? I&apos;d love to
-                hear about it and explore how we can turn it into a modern
-                digital experience.
+                I&apos;m a Full Stack Web Developer in Training who enjoys
+                building modern, responsive web applications. If you have a
+                project, collaboration idea, or junior developer opportunity,
+                feel free to connect with me.
+              </p>
+
+              <p className="mt-6 text-sm font-medium text-gray-300">
+                Open to learning, collaboration, and new opportunities.
               </p>
             </div>
 
             <div className="flex flex-col justify-center gap-4">
               <a
                 href="mailto:nadia36901haider@gmail.com"
-                className="rounded-2xl border border-white/10 bg-white/5 px-6 py-5 transition hover:border-violet-400/50 hover:bg-white/10"
+                className="group rounded-2xl border border-white/10 bg-white/5 px-6 py-5 transition hover:border-violet-400/50 hover:bg-white/10"
               >
                 <p className="text-sm text-gray-400">Email</p>
-
-                <p className="mt-1 text-base font-semibold text-white">
+                <p className="mt-1 break-words text-base font-semibold text-white transition group-hover:text-violet-300">
                   nadia36901haider@gmail.com
+                </p>
+                <p className="mt-2 text-sm text-gray-500">
+                  Send me an email →
                 </p>
               </a>
 
@@ -40,12 +46,29 @@ const Contact = () => {
                 href="https://github.com/devnadiaa"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-2xl border border-white/10 bg-white/5 px-6 py-5 transition hover:border-violet-400/50 hover:bg-white/10"
+                className="group rounded-2xl border border-white/10 bg-white/5 px-6 py-5 transition hover:border-violet-400/50 hover:bg-white/10"
               >
                 <p className="text-sm text-gray-400">GitHub</p>
-
-                <p className="mt-1 text-base font-semibold text-white">
+                <p className="mt-1 text-base font-semibold text-white transition group-hover:text-violet-300">
                   github.com/devnadiaa
+                </p>
+                <p className="mt-2 text-sm text-gray-500">
+                  Explore my projects →
+                </p>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/nadia-akter-662992442/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group rounded-2xl border border-white/10 bg-white/5 px-6 py-5 transition hover:border-violet-400/50 hover:bg-white/10"
+              >
+                <p className="text-sm text-gray-400">LinkedIn</p>
+                <p className="mt-1 break-words text-base font-semibold text-white transition group-hover:text-violet-300">
+                  Connect with me on LinkedIn
+                </p>
+                <p className="mt-2 text-sm text-gray-500">
+                  Let&apos;s connect professionally →
                 </p>
               </a>
             </div>
