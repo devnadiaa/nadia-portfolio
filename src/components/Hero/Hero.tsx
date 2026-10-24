@@ -9,7 +9,7 @@ return ( <section id="home" className="relative overflow-hidden bg-white"> <div 
   <div className="relative mx-auto grid min-h-[calc(100vh-73px)] max-w-7xl items-center gap-14 px-6 py-20 lg:grid-cols-[1.1fr_0.9fr] lg:px-8">
     <div>
       <p className="mb-5 text-sm font-semibold uppercase tracking-[0.2em] text-violet-600">
-        Full Stack Web Developer in Training
+        AI-Driven Full Stack Web Engineer
       </p>
 
       <h1 className="max-w-4xl text-5xl font-bold leading-[1.08] tracking-tight text-gray-950 sm:text-6xl lg:text-7xl">

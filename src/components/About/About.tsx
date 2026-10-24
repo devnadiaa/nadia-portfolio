@@ -8,12 +8,12 @@ const About = () => {
     {
       title: "Real-World Projects",
       description:
-        "Turning practical ideas and real-world problems into useful, responsive, and deployed web applications.",
+        "Transforming practical ideas into responsive, user-friendly, and deployed web applications that solve real-world problems.",
     },
     {
-      title: "User-Focused Development",
+      title: "AI-Driven Innovation",
       description:
-        "Creating clean, responsive, accessible, and intuitive experiences with thoughtful design and functionality.",
+        "Exploring how artificial intelligence and modern web technologies can create smarter, more meaningful digital experiences.",
     },
   ];
 
@@ -38,16 +38,25 @@ const About = () => {
             </h2>
 
             <p className="mt-6 max-w-xl text-lg leading-8 text-gray-600">
-              I&apos;m Nadia Akter, a Full Stack Web Developer in training
-              focused on building modern, responsive, and user-friendly web
-              applications.
+              I&apos;m Nadia Akter, an aspiring AI-Driven Full Stack Web
+              Engineer passionate about building modern, responsive, and
+              user-friendly digital experiences.
             </p>
 
             <p className="mt-5 max-w-xl leading-7 text-gray-500">
-              I enjoy turning ideas and real-world problems into practical
-              digital experiences using React, Next.js, TypeScript, and modern
-              web technologies. I&apos;m continuously learning and improving
-              through hands-on projects.
+              With an academic background in Political Science, my journey
+              into technology reflects my curiosity, adaptability, and
+              commitment to continuous learning. My interest in web
+              development grew from a desire to turn ideas into practical
+              digital solutions and solve real-world problems.
+            </p>
+
+            <p className="mt-5 max-w-xl leading-7 text-gray-500">
+              I&apos;m developing my expertise in React, Next.js, TypeScript,
+              and modern web technologies through hands-on projects while
+              exploring the potential of AI to enhance digital experiences.
+              I believe that great technology combines critical thinking,
+              thoughtful design, and purposeful innovation.
             </p>
           </div>
 
@@ -85,7 +94,7 @@ const About = () => {
               </p>
 
               <p className="mt-2 text-lg font-semibold text-gray-950">
-                Full Stack Web Development
+                Full Stack Development & AI Integration
               </p>
             </div>
 
