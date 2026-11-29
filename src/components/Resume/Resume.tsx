@@ -27,7 +27,7 @@ const Resume = () => {
 
               <div className="mt-8 flex flex-wrap gap-4">
                 <a
-                  href="/assets/resume.pdf"
+                  href="https://drive.google.com/file/d/1klEbCx1XGTYsUyGytAIs0A7f0kYuggIJ/view"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-xl bg-gray-950 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-violet-700"
@@ -39,8 +39,9 @@ const Resume = () => {
                 </a>
 
                 <a
-                  href="/assets/resume.pdf"
-                  download="Nadia-Akter-Resume.pdf"
+                  href="https://drive.google.com/uc?export=download&id=1klEbCx1XGTYsUyGytAIs0A7f0kYuggIJ"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-xl border border-gray-300 bg-white px-6 py-3.5 text-sm font-semibold text-gray-800 transition hover:border-violet-300 hover:bg-violet-50"
                 >
                   Download CV
