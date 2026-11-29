@@ -45,6 +45,8 @@ const Skills = () => {
     "Google Gemini AI": "https://cdn.simpleicons.org/googlegemini/8E75B2",
   };
 
+  const textOnlyTechnologies = ["Better Auth", "JWT"];
+
   return (
     <section id="skills" className="bg-gray-50 py-24">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
@@ -78,36 +80,28 @@ const Skills = () => {
               </p>
 
               <div className="mt-7 flex flex-wrap gap-3">
-                {skill.technologies.map((technology) => {
-                  const iconUrl = specialIcons[technology];
-
-                  const hasIcon = [
-                    "Better Auth",
-                    "JWT",
-                  ].includes(technology) === false;
-
-                  return (
-                    <div
-                      key={technology}
-                      className="flex items-center gap-2 rounded-2xl border border-gray-200 bg-gray-50 p-3 transition duration-300 hover:-translate-y-1 hover:border-violet-300 hover:bg-white"
-                    >
-                      {hasIcon ? (
-                        <img
-                          src={
-                            iconUrl ||
-                            `https://skillicons.dev/icons?i=${technology}`
-                          }
-                          alt={technology}
-                          className="h-10 w-10 object-contain"
-                        />
-                      ) : (
-                        <span className="px-2 py-2 text-sm font-semibold text-violet-700">
-                          {technology}
-                        </span>
-                      )}
-                    </div>
-                  );
-                })}
+                {skill.technologies.map((technology) => (
+                  <div
+                    key={technology}
+                    className="flex items-center gap-2 rounded-2xl border border-gray-200 bg-gray-50 p-3 transition duration-300 hover:-translate-y-1 hover:border-violet-300 hover:bg-white"
+                  >
+                    {textOnlyTechnologies.includes(technology) ? (
+                      <span className="px-2 py-2 text-sm font-semibold text-violet-700">
+                        {technology}
+                      </span>
+                    ) : (
+                      <img
+                        src={
+                          specialIcons[technology] ||
+                          `https://skillicons.dev/icons?i=${technology}`
+                        }
+                        alt={technology}
+                        className="h-10 w-10 object-contain"
+                        loading="lazy"
+                      />
+                    )}
+                  </div>
+                ))}
               </div>
             </div>
           ))}
