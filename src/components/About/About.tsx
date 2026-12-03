@@ -3,17 +3,27 @@ const About = () => {
     {
       title: "Full Stack Development",
       description:
-        "Building modern web applications with React, Next.js, TypeScript, APIs, and databases.",
+        "Building modern web applications with React, Next.js, TypeScript, Node.js, Express.js, APIs, and MongoDB.",
+    },
+    {
+      title: "Frontend Development",
+      description:
+        "Creating responsive and accessible user interfaces using React, Next.js, Tailwind CSS, and reusable components with a focus on modern design and user experience.",
+    },
+    {
+      title: "Backend & API Development",
+      description:
+        "Developing RESTful APIs, implementing authentication and JWT authorization, managing databases, and building secure server-side functionality with Node.js and Express.js.",
     },
     {
       title: "Real-World Projects",
       description:
-        "Transforming practical ideas into responsive, user-friendly, and deployed web applications that solve real-world problems.",
+        "Building practical applications like FixMate, StudioSpace, and Bazar Dor, transforming ideas into responsive, user-friendly, and deployed full-stack solutions.",
     },
     {
       title: "AI-Driven Innovation",
       description:
-        "Exploring how artificial intelligence and modern web technologies can create smarter, more meaningful digital experiences.",
+        "Exploring artificial intelligence and integrating Gemini AI-powered features into modern web applications to create smarter and more meaningful digital experiences.",
     },
   ];
 
@@ -38,25 +48,35 @@ const About = () => {
             </h2>
 
             <p className="mt-6 max-w-xl text-lg leading-8 text-gray-600">
-              I&apos;m Nadia Akter, an aspiring AI-Driven Full Stack Web
-              Engineer passionate about building modern, responsive, and
-              user-friendly digital experiences.
+              I&apos;m Nadia Akter, an aspiring Full Stack Web Developer
+              passionate about building modern, responsive, and user-friendly
+              digital experiences with a growing interest in AI-powered
+              applications.
             </p>
 
             <p className="mt-5 max-w-xl leading-7 text-gray-500">
               With an academic background in Political Science, my journey
               into technology reflects my curiosity, adaptability, and
-              commitment to continuous learning. My interest in web
-              development grew from a desire to turn ideas into practical
-              digital solutions and solve real-world problems.
+              commitment to continuous learning. I transitioned into web
+              development with a passion for turning ideas into practical
+              digital solutions and solving real-world problems.
             </p>
 
             <p className="mt-5 max-w-xl leading-7 text-gray-500">
-              I&apos;m developing my expertise in React, Next.js, TypeScript,
-              and modern web technologies through hands-on projects while
-              exploring the potential of AI to enhance digital experiences.
-              I believe that great technology combines critical thinking,
-              thoughtful design, and purposeful innovation.
+              I work with React, Next.js, TypeScript, Node.js, Express.js,
+              and MongoDB to develop full-stack applications. Through
+              projects like FixMate, StudioSpace, and Bazar Dor, I&apos;ve
+              gained practical experience in building responsive interfaces,
+              developing backend APIs, implementing authentication, and
+              integrating payment systems. I&apos;m also exploring AI
+              integration to create smarter and more meaningful user
+              experiences.
+            </p>
+
+            <p className="mt-5 max-w-xl leading-7 text-gray-500">
+              I believe great technology combines critical thinking,
+              thoughtful design, continuous learning, and purposeful
+              innovation.
             </p>
           </div>
 
@@ -94,7 +114,7 @@ const About = () => {
               </p>
 
               <p className="mt-2 text-lg font-semibold text-gray-950">
-                Full Stack Development & AI Integration
+                Full Stack Development, AI Integration & Real-World Applications
               </p>
             </div>
 

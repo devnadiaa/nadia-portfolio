@@ -26,6 +26,19 @@ const Education = () => {
     },
   ];
 
+  const technologies = [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "REST APIs",
+    "Git & GitHub",
+    "Gemini AI",
+  ];
+
   return (
     <section id="education" className="bg-gray-50 py-24">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
@@ -66,21 +79,20 @@ const Education = () => {
               </p>
 
               <p className="mt-4 text-sm leading-7 text-gray-600">
-                Learning modern web development by building practical
-                projects with React, Next.js, TypeScript, APIs, and databases.
+                Building practical full-stack applications while strengthening
+                my skills in frontend development, backend engineering,
+                database management, authentication, and AI integration.
               </p>
 
               <div className="mt-5 flex flex-wrap gap-2">
-                {["React", "Next.js", "TypeScript", "MongoDB"].map(
-                  (technology) => (
-                    <span
-                      key={technology}
-                      className="rounded-full border border-gray-200 bg-gray-50 px-3 py-1.5 text-xs font-medium text-gray-600"
-                    >
-                      {technology}
-                    </span>
-                  ),
-                )}
+                {technologies.map((technology) => (
+                  <span
+                    key={technology}
+                    className="rounded-full border border-gray-200 bg-gray-50 px-3 py-1.5 text-xs font-medium text-gray-600"
+                  >
+                    {technology}
+                  </span>
+                ))}
               </div>
             </div>
           </div>
