@@ -1,7 +1,28 @@
+import Link from "next/link";
+
 const Experience = () => {
   const experiences = [
     {
       number: "01",
+      title: "LifeDrop",
+      type: "Blood Donation Management Platform",
+      description:
+        "Developed a full-stack blood donation platform with role-based dashboards for donors, volunteers, and administrators. Features include donation request management, donor search, funding through Stripe, payment receipts, and an AI-powered chatbot supporting English and Bangla.",
+      technologies: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Better Auth",
+        "Stripe",
+        "Gemini AI",
+      ],
+    },
+    {
+      number: "02",
       title: "FixMate",
       type: "Full Stack Service Marketplace",
       description:
@@ -17,7 +38,7 @@ const Experience = () => {
       ],
     },
     {
-      number: "02",
+      number: "03",
       title: "StudioSpace",
       type: "Full Stack Web Application",
       description:
@@ -33,7 +54,26 @@ const Experience = () => {
       ],
     },
     {
-      number: "03",
+      number: "04",
+      title: "SpotterRoute",
+      type: "Weather-Aware Truck Routing",
+      description:
+        "Built a weather-aware truck routing application that helps users explore routes using weather conditions, truck load weight, and travel information. Includes map-based route visualization, checkpoints, weather forecasts, and route risk insights.",
+      technologies: [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "TomTom API",
+        "Open-Meteo API",
+        "Leaflet",
+      ],
+    },
+    {
+      number: "05",
       title: "Full Stack Web Development",
       type: "Hands-on Project Experience",
       description:
@@ -41,7 +81,7 @@ const Experience = () => {
       technologies: ["Next.js", "React", "TypeScript"],
     },
     {
-      number: "04",
+      number: "06",
       title: "Bazar Dor",
       type: "Full Stack Project",
       description:
@@ -49,7 +89,7 @@ const Experience = () => {
       technologies: ["Next.js", "MongoDB", "Better Auth"],
     },
     {
-      number: "05",
+      number: "07",
       title: "FitLog",
       type: "Web Application Project",
       description:
@@ -57,7 +97,7 @@ const Experience = () => {
       technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
     },
     {
-      number: "06",
+      number: "08",
       title: "DevStack",
       type: "Frontend Project",
       description:
@@ -65,6 +105,8 @@ const Experience = () => {
       technologies: ["React", "TypeScript", "Tailwind CSS"],
     },
   ];
+
+  const visibleExperiences = experiences.slice(0, 4);
 
   return (
     <section id="experience" className="relative overflow-hidden bg-gray-950 py-24">
@@ -99,18 +141,14 @@ const Experience = () => {
             <h3 className="mt-3 text-xl font-bold text-white">
               Full Stack Web Developer
             </h3>
-            <p className="mt-1 text-sm text-gray-400">
-              In Training
-            </p>
+            <p className="mt-1 text-sm text-gray-400">In Training</p>
           </div>
 
           <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
             <p className="text-sm font-medium text-gray-400">
               Featured Projects
             </p>
-            <h3 className="mt-3 text-3xl font-bold text-white">
-              06
-            </h3>
+            <h3 className="mt-3 text-3xl font-bold text-white">08</h3>
             <p className="mt-1 text-sm text-gray-400">
               Hands-on development projects
             </p>
@@ -139,7 +177,7 @@ const Experience = () => {
         </div>
 
         <div className="grid gap-5 md:grid-cols-2">
-          {experiences.map((experience) => (
+          {visibleExperiences.map((experience) => (
             <div
               key={experience.number}
               className="group rounded-3xl border border-white/10 bg-white/[0.04] p-7 transition duration-300 hover:-translate-y-1 hover:border-violet-400/40 hover:bg-white/[0.07] sm:p-8"
@@ -176,6 +214,16 @@ const Experience = () => {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="mt-12 text-center">
+          <Link
+            href="/experience"
+            className="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-violet-500/10 px-8 py-3.5 text-sm font-semibold text-violet-300 transition duration-300 hover:-translate-y-1 hover:border-violet-400 hover:bg-violet-500/20"
+          >
+            See More
+            <span aria-hidden="true">→</span>
+          </Link>
         </div>
       </div>
     </section>
